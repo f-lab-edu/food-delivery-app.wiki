@@ -1,5 +1,5 @@
 # food delivery app wiki
 
 ### Issue Posting
-- jansegety
+- [jansegety](https://github.com/f-lab-edu/food-delivery-app/wiki/Issue-Posting(jansegety))
 - wookieOH
